@@ -1,0 +1,29 @@
+{
+  "title": "Precios Gas",
+  "config": {
+    "step": {
+      "user": {
+        "title": "Precios Gas",
+        "description": "Konfiguratu Precios Gas",
+        "data": {
+          "url": "APIaren URLa",
+          "category": "Prezio-kategoria"
+        }
+      }
+    },
+    "error": {
+      "cannot_connect": "Ezin da APIarekin konektatu",
+      "invalid_response": "APIaren erantzun baliogabea"
+    }
+  },
+  "entity": {
+    "sensor": {
+      "variable_rate": {
+        "name": "Tarifa aldakorra"
+      },
+      "fixed_rate": {
+        "name": "Tarifa finkoa"
+      }
+    }
+  }
+}
