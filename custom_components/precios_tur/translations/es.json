@@ -4,10 +4,10 @@
     "step": {
       "user": {
         "title": "Precios de Gas",
-        "description": "Configurar el Precios de Gas",
+        "description": "Configurar Precios de Gas",
         "data": {
           "url": "URL de la API",
-          "category": "Categoría"
+          "category": "Categoría de precio"
         }
       }
     },
@@ -19,10 +19,10 @@
   "entity": {
     "sensor": {
       "variable_rate": {
-        "name": "Tarifa Variable"
+        "name": "Tarifa variable"
       },
       "fixed_rate": {
-        "name": "Tarifa Fija"
+        "name": "Tarifa fija"
       }
     }
   }
